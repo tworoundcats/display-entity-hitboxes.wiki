@@ -13,6 +13,7 @@ Put the mod jar in the `mods` folder of **BOTH the client and the server**. Coll
 
 Lithium rewrites entity collision and ignores display hitboxes, which causes jittery or missing collision.
 
+If Lithium is installed, it will automatically set that option for you and prompt for a restart on first launch.
 
 The fix is to disable Lithium's entity collision rewrite. Add this to `config/lithium.properties`:
 
@@ -20,10 +21,7 @@ The fix is to disable Lithium's entity collision rewrite. Add this to `config/li
 
 and restart the game. The rest of Lithium can stay enabled.
 
-
 ## Animated Java
-Rigs exported by Animated Java work as normal displays and get hitboxes and collision. See [Physics](Physics) for moving rigs.
+Rigs exported by Animated Java work as normal displays and get hitboxes and collision.
 
 ## Known conflicts
-- Lithium (see above)
-- TODO: list any other mods you have tested
